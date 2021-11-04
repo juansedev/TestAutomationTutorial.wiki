@@ -1,2 +1,4 @@
-[Configurando el entorno]()
-[Tutorial #1]()
+# Destacados
+
+* [Configurando el entorno]()
+* [Tutorial #1]()
