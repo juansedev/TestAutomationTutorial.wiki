@@ -1,1 +1,1 @@
-By [Juan Sebastian LLano](https://www.linkedin.com/in/juansebastianllanogallego/)
+By [Juan Sebastian LLano Gallego - TAE](https://www.linkedin.com/in/juansebastianllanogallego/)
