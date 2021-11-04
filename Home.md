@@ -19,3 +19,16 @@ Te cuento un poco sobre mi mi nombre es Juan Sebastian, durante el ultimo año h
 * [Apache Log4j 2](https://logging.apache.org/log4j/2.x/)
 
 
+
+https://www.guru99.com/data-driven-testing.html
+
+
+https://github.com/bonigarcia/webdrivermanager
+
+https://bonigarcia.dev/webdrivermanager/
+
+https://github.com/bonigarcia/webdrivermanager-examples
+
+https://bonigarcia.dev/webdrivermanager/depei
+
+
