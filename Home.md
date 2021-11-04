@@ -31,4 +31,5 @@ https://github.com/bonigarcia/webdrivermanager-examples
 
 https://bonigarcia.dev/webdrivermanager/depei
 
+https://stackoverflow.com/questions/38038920/visibilityofelementlocated-vs-presenceofelementlocated
 
