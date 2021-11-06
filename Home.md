@@ -33,3 +33,5 @@ https://bonigarcia.dev/webdrivermanager/depei
 
 https://stackoverflow.com/questions/38038920/visibilityofelementlocated-vs-presenceofelementlocated
 
+https://www.browserstack.com/guide/wait-commands-in-selenium-webdriver
+
