@@ -92,6 +92,8 @@ Apache Maven es una herramienta que estandariza la configuración de un proyecto
 
 ```
 * [WebDriverManager » 4.3.1](https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager/4.3.1)
+
+![](https://camo.githubusercontent.com/8ea8f646e11d6aa410c3632808cb3b9769b12ee90b865715f7765289cc358029/68747470733a2f2f626f6e696761726369612e6769746875622e696f2f696d672f77646d2e706e67)
 ```
 <!-- https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
 <dependency>
