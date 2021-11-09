@@ -1,5 +1,3 @@
-# Algunas definiciones y conceptos
-
 ## WedDriver
 ## Page Object Model
 ## Selenium core / Selenium test
