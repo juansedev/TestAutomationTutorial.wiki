@@ -1,15 +1,21 @@
 # Configuración del entorno
 
 ### JDK 
+
 [Amazon Corretto 11.8.13](https://docs.aws.amazon.com/es_es/corretto/latest/corretto-11-ug/downloads-list.html)
 
 ## IDE
+![a](https://dashboard.snapcraft.io/site_media/appmedia/2017/10/logo_zjwX5FR.png)
+### [IntelliJ: ](https://www.jetbrains.com/es-es/idea/download/#section=windows)
+Un entorno de desarrollo integrado​ o entorno de desarrollo interactivo, en inglés Integrated Development Environment (IDE), es una aplicación informática que proporciona servicios integrales para facilitarle al desarrollador o programador el desarrollo de software.
 
-Un entorno de desarrollo integrado1​ o entorno de desarrollo interactivo, en inglés Integrated Development Environment (IDE), es una aplicación informática que proporciona servicios integrales para facilitarle al desarrollador o programador el desarrollo de software.
+![Estableciendo versión de JDK en IntelliJ](https://resources.jetbrains.com/help/img/idea/2021.2/project_structure_project.png)
+[Estructura del proyecto](https://www.jetbrains.com/help/idea/project-settings-and-structure.html), en esta ocasión se debe de seleccionar la version del JDK que se haya descargado. Para lo proyectos que vamos a trabajar sera el [Amazon Corretto 11.8.13](https://docs.aws.amazon.com/es_es/corretto/latest/corretto-11-ug/downloads-list.html)
 
-### [IntelliJ](https://www.jetbrains.com/es-es/idea/download/#section=windows)
 
 ## Apache Maven
+![Apache Maven](http://javadesde0.com/wp-content/uploads/apache-maven.png)
+
 Apache Maven es una herramienta que estandariza la configuración de un proyecto en todo su ciclo de vida, como por ejemplo en todas las fases de compilación y empaquetado y la instalación de mecanismos de distribución de librerías, para que puedan ser utilizadas por otros desarrolladores y equipos de desarrollo.
 
 ### [Maven repository](https://mvnrepository.com/) : Gestión de dependencias y ciclo de vida del proyecto.
