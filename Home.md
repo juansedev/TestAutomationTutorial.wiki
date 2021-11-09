@@ -15,23 +15,9 @@ Te cuento un poco sobre mi mi nombre es Juan Sebastian, durante el ultimo año h
 # 📚 Enlaces adicionales
 
 * [Qué es Apache Maven - OpenWebinar](https://openwebinars.net/blog/que-es-apache-maven/)
-* [WebDriverManager -  Repositorio oficial](https://github.com/bonigarcia/webdrivermanager)
+* [WebDriverManager - Repositorio oficial](https://github.com/bonigarcia/webdrivermanager)
+* [WebDriverManager - Documentation](https://bonigarcia.dev/webdrivermanager/)
 * [Apache Log4j 2](https://logging.apache.org/log4j/2.x/)
-
-
-
-https://www.guru99.com/data-driven-testing.html
-
-
-https://github.com/bonigarcia/webdrivermanager
-
-https://bonigarcia.dev/webdrivermanager/
-
-https://github.com/bonigarcia/webdrivermanager-examples
-
-https://bonigarcia.dev/webdrivermanager/depei
-
-https://stackoverflow.com/questions/38038920/visibilityofelementlocated-vs-presenceofelementlocated
-
-https://www.browserstack.com/guide/wait-commands-in-selenium-webdriver
-
+* [What is Data Driven Testing? Learn to create Framework](https://www.guru99.com/data-driven-testing.html)
+* [VisibilityOfElementLocated Vs presenceOfElementLocated](https://stackoverflow.com/questions/38038920/visibilityofelementlocated-vs-presenceofelementlocated)
+* [How to use Wait commands in Selenium WebDriver](https://www.browserstack.com/guide/wait-commands-in-selenium-webdriver)
