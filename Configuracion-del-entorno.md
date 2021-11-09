@@ -1,5 +1,8 @@
 # Configuración del entorno
 
+### JDK 
+[Amazon Corretto 11.8.13](https://docs.aws.amazon.com/es_es/corretto/latest/corretto-11-ug/downloads-list.html)
+
 ## IDE
 
 Un entorno de desarrollo integrado1​ o entorno de desarrollo interactivo, en inglés Integrated Development Environment (IDE), es una aplicación informática que proporciona servicios integrales para facilitarle al desarrollador o programador el desarrollo de software.
