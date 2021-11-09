@@ -1,4 +1,4 @@
-### Made with :heart: by, Juan Sebastian Llano Gallego.
+### Made with :heart: by Juan Sebastian Llano Gallego.
 
 __Where to find me__
 <p>
