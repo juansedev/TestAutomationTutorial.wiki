@@ -15,6 +15,7 @@ Te cuento un poco sobre mi mi nombre es Juan Sebastian, durante el ultimo año h
 # 📚 Enlaces adicionales
 
 * [Qué es Apache Maven - OpenWebinar](https://openwebinars.net/blog/que-es-apache-maven/)
+* [Documentación Selenium Espanol](https://www.selenium.dev/es/documentation/overview/)
 * [WebDriverManager - Repositorio oficial](https://github.com/bonigarcia/webdrivermanager)
 * [WebDriverManager - Documentation](https://bonigarcia.dev/webdrivermanager/)
 * [Apache Log4j 2](https://logging.apache.org/log4j/2.x/)
