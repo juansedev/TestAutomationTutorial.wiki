@@ -13,7 +13,7 @@ Te cuento un poco sobre mi nombre es Juan Sebastian, durante el último año he 
 
 ## 👩‍🎓 Como revisar este Repo / Wiki
 
-Al lado derecho de la Wiki se encontrarán dos cajones, en el primero se encuentran una lista de __Páginas__ y una lista de __Destacados.__
+Al lado derecho de la Wiki se encontrarán dos cajones, en el primero se encuentran una lista de __Páginas__ y una lista de __Destacados.__ Si estas en un celular estas listas se verán al final de las páginas. 
 
 Espero poder actualizar este repo frecuentemente, mi idea es compartir unas bases de las cuales partir en el camino a iniciarse como Ingeniero de Pruebas Automatizadas / Test Automation Engineer. 
 
