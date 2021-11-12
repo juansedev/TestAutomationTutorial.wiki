@@ -11,7 +11,7 @@ Te cuento un poco sobre mi nombre es Juan Sebastian, durante el último año he 
 * **WebDriverManager**: WebDriverManager es una biblioteca Java de código abierto que lleva a cabo la gestión (es decir, la descarga, la configuración y el mantenimiento) de los controladores requeridos por Selenium WebDriver (por ejemplo, chromedriver, geckodriver, msedgedriver, etc.) de forma totalmente automatizada. 
 * **Apache Log4j 2**: Como herramienta para generación de logs.
 
-## ⚙️ Como revisar este Repo / Wiki
+## 👩‍🎓 Como revisar este Repo / Wiki
 
 Al lado derecho de la Wiki se encontrarán dos cajones, en el primero se encuentran una lista de __Páginas__ y una lista de __Destacados.__
 
@@ -19,7 +19,7 @@ Espero poder actualizar este repo frecuentemente, mi idea es compartir unas base
 
 Busco desmenuzar desde mi opinión conceptos que considero __claves__ en este rol, a lo largo de la _Wiki_ estaré dejando imágenes y enlaces a fuentes adicionales para aclarar.
 
-__Nota aclaratoria la mayor parte de la documentación, al menos la de mejor calidad se encuentra en Inglés. Espero no te desanimes y por el contrario lo veas como una motivación más para recorrer este camino.__
+🔎 __Nota aclaratoria la mayor parte de la documentación, al menos la de mejor calidad se encuentra en Inglés. Espero no te desanimes y por el contrario lo veas como una motivación más para recorrer este camino.__
 
 
 # 📚 Enlaces adicionales
