@@ -22,6 +22,10 @@ Busco desmenuzar desde mi opinión conceptos que considero __claves__ en este ro
 🔎 __Nota aclaratoria la mayor parte de la documentación, al menos la de mejor calidad se encuentra en Inglés. Espero no te desanimes y por el contrario lo veas como una motivación más para recorrer este camino.__
 
 
+# Recomendación:
+
+[Test Automation University](https://testautomationu.applitools.com/learningpaths.html)
+
 # 📚 Enlaces adicionales
 
 * [Qué es Apache Maven - OpenWebinar](https://openwebinars.net/blog/que-es-apache-maven/)
